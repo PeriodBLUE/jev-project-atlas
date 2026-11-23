@@ -7,8 +7,8 @@
 **869 projects with pinned source evidence — searchable by use case, language, license, and the exact point where JEV makes a decision.**
 
 [![verified](https://img.shields.io/badge/source_verified-869-14b8a6?style=flat-square)](CATALOG.md)
-[![discovered](https://img.shields.io/badge/topic_discovered-2000-3b82f6?style=flat-square)](data/discovered-repos.json)
-[![updated](https://img.shields.io/badge/updated-2026--11--16-8b5cf6?style=flat-square)](METHODOLOGY.md)
+[![discovered](https://img.shields.io/badge/topic_discovered-1995-3b82f6?style=flat-square)](data/discovered-repos.json)
+[![updated](https://img.shields.io/badge/updated-2026--11--23-8b5cf6?style=flat-square)](METHODOLOGY.md)
 [![license](https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square)](LICENSE)
 
 **[Explore the live atlas →](https://periodblue.github.io/jev-project-atlas/)** &nbsp;·&nbsp; [Browse the catalog](CATALOG.md) &nbsp;·&nbsp; [Use the data](#use-the-data)
@@ -25,7 +25,7 @@
 
 ## The JEV ecosystem, without the noise
 
-GitHub has **2,000 repositories tagged `jev`**. A topic tells you almost nothing: the project may call JEV in production, mention it in a roadmap, imitate its interface, or simply carry a noisy label.
+GitHub has **1,995 repositories tagged `jev`**. A topic tells you almost nothing: the project may call JEV in production, mention it in a roadmap, imitate its interface, or simply carry a noisy label.
 
 **JEV Project Atlas tells those apart.** It keeps every discoverable lead, but only promotes a project after its public source reveals the actual integration or decision point.
 
@@ -33,7 +33,7 @@ GitHub has **2,000 repositories tagged `jev`**. A topic tells you almost nothing
 <tr>
 <td align="center" width="33%"><h2>869</h2><b>verified projects</b><br><sub>each linked to immutable source</sub></td>
 <td align="center" width="33%"><h2>17</h2><b>application domains</b><br><sub>from agents to databases</sub></td>
-<td align="center" width="33%"><h2>2,000</h2><b>repos monitored</b><br><sub>the recall layer stays searchable</sub></td>
+<td align="center" width="33%"><h2>1,995</h2><b>repos monitored</b><br><sub>the recall layer stays searchable</sub></td>
 </tr>
 </table>
 
